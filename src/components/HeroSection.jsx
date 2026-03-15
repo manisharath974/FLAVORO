@@ -3,8 +3,11 @@
 
 import React from "react";
 import burger from "../assets/burger2.jpeg";
+import { useNavigate } from "react-router-dom";
+
 
 const HeroSection = () => {
+  const navigate = useNavigate()
   return (
     <div className="min-h-screen">
       <section className="py-6 px-4">
@@ -23,6 +26,21 @@ const HeroSection = () => {
                 Snap a photo of your fridge. We&apos;ll tell you what to cook.
                 Save money, reduce waste, and eat better tonight.
               </p>
+
+              <div className="flex gap-4">
+                <button
+                  onClick={() => navigate("/login")}
+                  className="px-8 py-3 border-2 border-green-500 text-green-500 font-semibold rounded-lg hover:bg-green-500 hover:text-white transition-colors"
+                >
+                  Login
+                </button>
+                <button
+                  onClick={() => navigate("/signup")}
+                  className="px-8 py-3 bg-green-500 text-white font-semibold rounded-lg hover:bg-green-600 transition-colors"
+                >
+                  Sign Up
+                </button>
+              </div>
 
               <p className="mt-6 text-sm text-stone-500">
                 <span className="font-bold text-stone-900">10k+ cooks</span>{" "}

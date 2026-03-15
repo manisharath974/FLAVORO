@@ -27,27 +27,8 @@ const CartDetails = () => {
         {/* Left Section - Account/Delivery/Payment */}
         <div className="flex-1 flex flex-col gap-6">
 
-          {/* Accounts Section */}
-          <div className="bg-white rounded-lg shadow-md p-8">
-            <h2 className="font-semibold text-xl mb-3">Accounts</h2>
-            <p className="text-gray-500 mb-6">
-              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Laboriosam
-            </p>
-            <div className="flex gap-4">
-              <button
-                onClick={() => navigate("/login")}
-                className="px-8 py-3 border-2 border-green-500 text-green-500 font-semibold rounded-lg hover:bg-green-500 hover:text-white transition-colors"
-              >
-                Login
-              </button>
-              <button
-                onClick={() => navigate("/signup")}
-                className="px-8 py-3 bg-green-500 text-white font-semibold rounded-lg hover:bg-green-600 transition-colors"
-              >
-                Sign Up
-              </button>
-            </div>
-          </div>
+
+
 
           {/* Delivery Address Section */}
           <div className="bg-white rounded-lg shadow-md p-8">
@@ -57,42 +38,42 @@ const CartDetails = () => {
 
           {/* Payment Section */}
           <div className="bg-white rounded-lg shadow-md p-8">
-  <h2 className="font-semibold text-xl text-gray-700 mb-6">Payment</h2>
+            <h2 className="font-semibold text-xl text-gray-700 mb-6">Payment</h2>
 
-  <div className="space-y-4">
+            <div className="space-y-4">
 
-    {/* Cash on Delivery */}
-    <label className="flex items-center justify-between border rounded-lg p-4 cursor-pointer hover:border-green-500 transition">
-      <div className="flex items-center gap-3">
-        <input
-          type="radio"
-          name="payment"
-          value="cod"
-          className="accent-green-600 w-4 h-4"
-        />
-        <span className="text-gray-700 font-medium">
-          Cash on Delivery
-        </span>
-      </div>
-    </label>
+              {/* Cash on Delivery */}
+              <label className="flex items-center justify-between border rounded-lg p-4 cursor-pointer hover:border-green-500 transition">
+                <div className="flex items-center gap-3">
+                  <input
+                    type="radio"
+                    name="payment"
+                    value="cod"
+                    className="accent-green-600 w-4 h-4"
+                  />
+                  <span className="text-gray-700 font-medium">
+                    Cash on Delivery
+                  </span>
+                </div>
+              </label>
 
-    {/* Online Payment */}
-    <label className="flex items-center justify-between border rounded-lg p-4 cursor-pointer hover:border-green-500 transition">
-      <div className="flex items-center gap-3">
-        <input
-          type="radio"
-          name="payment"
-          value="online"
-          className="accent-green-600 w-4 h-4"
-        />
-        <span className="text-gray-700 font-medium">
-          Online Payment
-        </span>
-      </div>
-    </label>
+              {/* Online Payment */}
+              <label className="flex items-center justify-between border rounded-lg p-4 cursor-pointer hover:border-green-500 transition">
+                <div className="flex items-center gap-3">
+                  <input
+                    type="radio"
+                    name="payment"
+                    value="online"
+                    className="accent-green-600 w-4 h-4"
+                  />
+                  <span className="text-gray-700 font-medium">
+                    Online Payment
+                  </span>
+                </div>
+              </label>
 
-  </div>
-</div>
+            </div>
+          </div>
         </div>
 
         {/* Right Section - Cart/Order Summary */}

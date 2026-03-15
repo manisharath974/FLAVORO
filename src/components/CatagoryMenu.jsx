@@ -15,7 +15,7 @@ const CatagoryMenu = () => {
     ];
     setcategories(uniqueCategories);
   };
-
+console.log(FoodData.map((food) => food.category));
   useEffect(() => {
     listUniqueCategories();
     let categoryFromParams = searchParams.get("category") || "All";

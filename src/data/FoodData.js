@@ -194,10 +194,8 @@ const FoodData = [
       price: 180,
       desc: "Indulge in a colorful assortment of chicken legpiece featuring juicy chunks of melon, berries, pineapple, and more. A sweet and refreshing snack that's both delicious and visually appealing.",
       category: "Lunch",
-      rating: 5.0,
-      
-
-    },
+      rating: 4.2,
+    }
   ];
   export default FoodData;
   
